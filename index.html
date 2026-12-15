@@ -1062,10 +1062,15 @@ const REFLEXION = {
 <li><p><strong>Grabamos y editamos el video.</strong> Escribimos el guion por bloques, grabamos en vertical y agregamos subtítulos y texto en pantalla.</p></li>
 <li><p><strong>Hicimos revisión cruzada.</strong> Alguien fuera del grupo, sin conocimientos de tecnología, leyó el contenido y probó el quiz; corregimos lo que no entendió y entregamos antes de la fecha límite.</p></li>
 </ol>`},
-    {g:'Grupo E', html:`<p><strong>Irvin Garay.</strong> Primero leí lo que pedía la asignación y acordamos entre todos los puntos a cubrir. Yo escogí la parte de "¿Cómo me protejo?": escribí los consejos paso a paso, los revisé para que se entendieran sin saber de tecnología, añadí cómo activar la verificación en dos pasos y puse la bibliografía.</p>
-<p><strong>Jose Rivas.</strong> Empezamos revisando la asignación y repartiéndonos las partes. A mí me tocó el elemento interactivo: armé un quiz con cinco mensajes, con sus respuestas y puntaje, mejoré su diseño y corregí la pantalla de resultados.</p>
-<p><strong>Anna Kam.</strong> Leímos las indicaciones entre todos y repartimos los puntos. Yo me encargué de explicar qué es el análisis de vulnerabilidades y por qué le debería importar a la gente. Antes de escribir revisé lo que ya habían hecho mis compañeros, para que mi parte encajara con la idea del revisado y con los casos de Panamá. Luego hice un borrador, le fui quitando palabras técnicas hasta que quedó fácil de leer, le puse un título con el estilo divertido de la página y lo sumé al documento del grupo.</p>
-<p><strong>Alexis Gonzalez.</strong> Primero leímos juntos lo que pedía la asignación y repartimos los temas para que cada quien trabajara una parte de la página. A mí me tocó encargarme del video explicativo del grupo y apoyar en la organización general del contenido, para que todo siguiera la misma línea. Antes de armar el guion revisé los textos y ejemplos de mis compañeros, para usar las mismas analogías de las puertas y ventanas, y fui ajustando el mensaje hasta que quedó corto, claro y directo. Al final revisamos entre todos cómo quedó integrada la página antes de redactar esta reflexión.</p>`},
+    {g:'Grupo E', html:`<ol type="1">
+<li><p><strong>Lectura de la asignación.</strong> Revisamos juntos las indicaciones y acordamos los puntos que debíamos cubrir: contenido para el ciudadano, video, elemento interactivo y reflexión.</p></li>
+<li><p><strong>Distribución del trabajo.</strong> Asignamos una sección a cada integrante. Anna Kam tomó qué es el análisis de vulnerabilidades y por qué importa. Joan Carvajal tomó los casos reales en Panamá. Irvin Garay, los pasos de protección. Jose Rivas, el elemento interactivo. Alexis Gonzalez, el video y la coordinación general del contenido.</p></li>
+<li><p><strong>Investigación y redacción individual.</strong> Cada integrante consultó sus propias fuentes y redactó su sección. Irvin incluyó la guía para activar la verificación en dos pasos y la bibliografía. Jose elaboró un quiz de cinco mensajes con sus respuestas y puntaje.</p></li>
+<li><p><strong>Unificación del enfoque.</strong> Anna revisó el avance de sus compañeros antes de cerrar sus partes. Así se mantuvieron la analogía de puertas y ventanas y la relación con los casos de Panamá en toda la página.</p></li>
+<li><p><strong>Adaptación del lenguaje.</strong> Revisamos los textos para eliminar los términos técnicos. El objetivo era que una persona sin conocimientos de tecnología pudiera entenderlos y seguir los pasos sin ayuda.</p></li>
+<li><p><strong>Piezas finales.</strong> Alexis preparó el guion y grabó el video. Jose mejoró el diseño del quiz y corrigió la pantalla de resultados.</p></li>
+<li><p><strong>Revisión grupal.</strong> Antes de redactar la reflexión y entregar el material, revisamos juntos cómo quedó integrada la página.</p></li>
+</ol>`},
     {g:'Grupo F', html:`<ol type="1">
 <li><p><strong>Elegimos tema y repartimos.</strong> Nos reunimos para escoger el tema y dividir los subtemas entre los tres: privacidad en el ciclo de vida de la IA, sesgos y marco legal panameño.</p></li>
 <li><p><strong>Fuentes por cuenta propia.</strong> Cada quien buscó fuentes académicas (IEEE Xplore, Google Académico, Mendeley) y las compartió con el grupo.</p></li>
@@ -1083,7 +1088,7 @@ const idMap={phishing:'t-phishing',malware:'t-malware',fraude:'t-fraude',intrusi
 const cardsWrap=document.getElementById('topicCards');
 const CARD_LAYOUT={phishing:['s4','var(--peach)'],malware:['s2 sm','var(--mint)'],fraude:['s2 sm','var(--sky)'],intrusiones:['s4','var(--lilac)'],vulns:['s4','var(--gold)'],etica:['s2 sm navy','var(--navy)']};
 const NAMES={phishing:'Phishing',malware:'Malware',fraude:'Fraude',intrusiones:'Intrusiones',vulns:'Vulnerabilidades',etica:'Ética'};
-const VIDEOS={intrusiones:'videos/intrusiones.mp4',fraude:'videos/fraude.mp4',malware:'videos/malware.mp4',phishing:'videos/phishing.mp4',vulns:'videos/vulns.mp4',etica:'videos/etica.mp4'};
+const VIDEOS={intrusiones:'intrusiones.mp4',fraude:'fraude.mp4',malware:'malware.mp4',phishing:'phishing.mp4',vulns:'vulns.mp4',etica:'etica.mp4'};
 const GRP={intrusiones:'A',fraude:'B',malware:'C',phishing:'D',vulns:'E',etica:'F'};
 order.forEach((key,i)=>{
   const t=TOPICS[key];
